@@ -1,0 +1,9 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, sans-serif; padding: 1.5rem; background: #f4f6f8; }
+header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; }
+button { padding: 0.5rem 1rem; cursor: pointer; }
+main { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+.card { background: #fff; border-radius: 8px; padding: 1rem; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+.card h2 { margin-bottom: 0.5rem; }
+.error { color: #b00020; margin-bottom: 1rem; }
+.hidden { display: none; }
